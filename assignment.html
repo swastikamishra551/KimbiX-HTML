@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <link rel="stylesheet" href="cssnotes.css">
+</head>
+
+<body>
+    <style>
+    /* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #253858;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Navigation */
+nav {
+    background-color: #e8a0a8;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #253858;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Main Section */
+main {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 20px;
+}
+
+/* Class Selector */
+section {
+    background-color: white;
+    margin-bottom: 25px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* ID Selector */
+#about {
+    text-align: center;
+}
+
+#about img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Skills */
+ul {
+    line-height: 2;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #253858;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #e08b98;
+}
+
+/* Footer */
+footer {
+    background-color: #253858;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+    <!-- Header -->
+    <header>
+        <h1>My Personal Profile</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+
+            <img src="https://placehold.co/250x250"
+                 alt="Placeholder profile portrait">
+
+            <p>
+                Hello! I am a Computer Science Engineering student.
+                I am interested in web development, programming,
+                and learning new technologies.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2>My Skills</h2>
+
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>C Programming</li>
+                <li>Problem Solving</li>
+            </ul>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="get">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name"
+                       minlength="2" required>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email"
+                       required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="10-digit phone number"
+                       pattern="[0-9]{10}"
+                       required>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          rows="4" required></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 My Personal Profile. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
